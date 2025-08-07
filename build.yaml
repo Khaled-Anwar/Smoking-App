@@ -1,0 +1,19 @@
+targets:
+  $default:
+    builders:
+      hive_generator|hive_generator:
+        options:
+          # Generate adapters for all models
+          generate_for:
+            - lib/models/*.dart
+        generate_for:
+          - lib/models/user_model.dart
+          - lib/models/smoking_session_model.dart
+          - lib/models/craving_model.dart
+          - lib/models/achievement_model.dart
+      
+      riverpod_generator|riverpod_generator:
+        options:
+          # Generate providers
+          generate_for:
+            - lib/providers/*.dart

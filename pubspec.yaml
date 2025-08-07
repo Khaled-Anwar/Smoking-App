@@ -1,0 +1,81 @@
+name: smoking_cessation_app
+description: AI-Powered Smoking Cessation Flutter Application with emulator compatibility
+publish_to: 'none'
+version: 1.0.0+1
+
+environment:
+  sdk: '>=3.0.0 <4.0.0'
+  flutter: ">=3.10.0"
+
+dependencies:
+  flutter:
+    sdk: flutter
+  
+  # State Management
+  flutter_riverpod: ^2.4.9
+  riverpod_annotation: ^2.3.3
+  
+  # UI & Design
+  material_color_utilities: 0.11.1
+  google_fonts: ^6.1.0
+  flutter_animate: ^4.2.0
+  
+  # Local Storage
+  hive: ^2.2.3
+  hive_flutter: ^1.1.0
+  path_provider: ^2.1.1
+  
+  # Firebase (for future cloud sync)
+  firebase_core: ^4.0.0
+  firebase_auth: ^6.0.0
+  cloud_firestore: ^6.0.0
+  
+  # Notifications & Scheduling
+  flutter_local_notifications: ^19.4.0
+  timezone: ^0.10.1
+  
+  # Date & Time
+  intl: ^0.20.2
+  
+  # Charts & Visualization
+  fl_chart: ^1.0.0
+  
+  # HTTP & API
+  http: ^1.1.2
+  dio: ^5.4.0
+  
+  # AI & ML (TensorFlow Lite for future ML integration)
+  tflite_flutter: ^0.11.0
+  
+  # Text-to-Speech for accessibility
+  flutter_tts: ^4.2.3
+  
+  # Utils
+  uuid: ^4.2.1
+  shared_preferences: ^2.2.2
+  
+  # Icons
+  cupertino_icons: ^1.0.6
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^6.0.0
+  
+  # Code Generation
+  riverpod_generator: ^2.3.9
+  build_runner: ^2.4.7
+  hive_generator: ^2.0.1
+  
+  # Testing
+  mockito: ^5.4.4
+  integration_test:
+    sdk: flutter
+
+flutter:
+  uses-material-design: true
+  
+  assets:
+    - assets/images/
+    - assets/icons/
+    - assets/ml_models/
